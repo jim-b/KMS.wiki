@@ -20,7 +20,7 @@
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.3.3. [User Management Functions][]<br>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.3.3. [User Get Functions][]<br>
 
-[overview]: https://github.com/jim-b/ECCSI-SAKKE/wiki#1-project-overview
+[overview]: https://github.com/jim-b/KMS/wiki#1-project-overview
 [highLevelSystemView]: https://github.com/jim-b/ECCSI-SAKKE/wiki#11-high-level-system-view
 [restrictionsOnUse]: https://github.com/jim-b/ECCSI-SAKKE/wiki#12-restrictions-on-use
 [otherImplementations]: https://github.com/jim-b/ECCSI-SAKKE/wiki#13-other-implementations
