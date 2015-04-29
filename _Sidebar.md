@@ -3,7 +3,7 @@
 &nbsp;1. [Project Overview][overview]<br>
   &nbsp;&nbsp;&nbsp;1.1. [Restrictions on use][restrictionsOnUse]<br>
   &nbsp;&nbsp;&nbsp;1.2. [Other Implementations][otherImplementations]<br>
-&nbsp;2. [Mikey Sakke][mikeySakke]<br>
+  &nbsp;&nbsp;&nsbp;1.3. [Mikey Sakke Overview][mikeySakke]<br>
 &nbsp;3. [Architecture][architecture]<br>
   &nbsp;&nbsp;&nbsp;3.1. [Design Decisions][designDecisions]<br>
   &nbsp;&nbsp;&nbsp;3.2. [Software Structure][softwareStructure]<br>
@@ -21,9 +21,7 @@
 
 [overview]: https://github.com/jim-b/KMS/wiki#1-project-overview
 [restrictionsOnUse]: https://github.com/jim-b/KMS/wiki#11-restrictions-on-use
-[otherImplementations]: https://github.com/jim-b/ECCSI-SAKKE/wiki#13-other-implementations
-
-[mikeySakke]: https://github.com/jim-b/ECCSI-SAKKE/wiki#2-mikey-sakke
+[mikeySakke]: https://github.com/jim-b/KMS/wiki#12-mikey-sakke-overview
 
 [architecture]: https://github.com/jim-b/ECCSI-SAKKE/wiki#3-architecture
 [designDecisions]: https://github.com/jim-b/ECCSI-SAKKE/wiki#31-design-decisions
