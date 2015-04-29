@@ -2,7 +2,7 @@
 ***
 &nbsp;1. [Project Overview][overview]<br>
   &nbsp;&nbsp;&nbsp;1.1. [Restrictions on use][restrictionsOnUse]<br>
-  &nbsp;&nbsp;&nsbp;1.2. [Mikey Sakke Overview][mikeySakke]<br>
+  &nbsp;&nbsp;&nbsp;1.2. [Mikey Sakke Overview][mikeySakke]<br>
 
 &nbsp;2. [Architecture][architecture]<br>
   &nbsp;&nbsp;&nbsp;3.1. [Design Decisions][designDecisions]<br>
