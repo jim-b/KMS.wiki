@@ -54,9 +54,9 @@ from:
 
     src/utils/log.h
 
-__of the ECCSI-SAKKE project__ and rebuild it. Then rebuild this (KMS) project.
+in __the ECCSI-SAKKE project__ and rebuild it. Then rebuild this (KMS) project.
 
-As is indicated in the previous [Directory/ File Layout]() section, _community_, _user_ and _kms_ information is stored in a directory name _storage_. If you want to have these files stored in another directory at some point in the future, you should modify:
+As is indicated in the previous [Directory/ File Layout]() section, _community_, _user_ and _kms_ information is stored in a directory named _storage_. If you want to have these files stored in another directory at some point in the future, you should modify:
 
     STORAGE_ROOT 
 
@@ -64,6 +64,6 @@ in
 
     inc/globals.h
 
-__of the ECCSI-SAKKE project__ and rebuild it. Then rebuild this (KMS) project again.
+in __the ECCSI-SAKKE project__ and rebuild it. Then rebuild this (KMS) project again.
 
 ***
