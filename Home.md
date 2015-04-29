@@ -12,20 +12,12 @@ This work was part of a personal project to try and understand how the cryptogra
 
 As part of my ECCSI-SAKKE [Mikey-Sakke](https://github.com/jim-b/Mikey-Sakke) investigations I also needed to be able to create my own key material, rather than rely on the RFC values alone. That work is this project with a (incredibly simple) text driven menu on top.
 
-##1.1. High Level Menu Structure
-The diagram below shows how the simple KMS menu structure provided with this project allows you to manage KMS, Ciommunities and Users.
-
-![](https://raw.githubusercontent.com/wiki/jim-b/KMS/images/KMS_MenuStructure.png)
-
-The code has the ability to store multiple KMS, Community and Users. Note! This implementation allows each KMS to have multiple Communities and these communities to have (obviously) multiple Users as shown here:
- 
- 
-## 1.2. Restrictions on use
+## 1.1. Restrictions on use
 None that I know of; You can use this code for free following the Apache 2.0 License, including the _kudos clause_ provided by the NOTICE text file.
 
 I'm not of entirely up to speed on licensing issues, if something's wrong or I've stepped on anyone else's toes, let me know and I'll put it right.
 
-## 1.3. Other implementations
+## 1.2. Other implementations
 There was an existing PoC (Proof of Concept) implementations which was invaluable to me in developing this project, for cross checking expected values. I have **a great deal** of respect for the people who worked on this it was fine work. If you get the chance to check out that version, you can find it here [Secollab's Mikey-Sakke implementation](https://bitbucket.org/secollab/libmikey-sakke/wiki/Home).
 
 I have recently heard of another implementation [Secure Chorus](https://bitbucket.org/securechorus). I do not know for sure if this is the product of the Secure Chorus Group _per se_. Also, I have not checked it out to have a look as I've been to busy doing this.
@@ -34,7 +26,28 @@ If you're investigating Mikey Sakke you might want to have a look at either or b
 
 If you know of any other freely implementations please let me know and I'll add them here (see Contact Details below).
 
+##1.3. High Level Menu Structure
+The diagram below shows how the simple KMS menu structure provided with this project allows you to manage KMS, Ciommunities and Users.
 
+![](https://raw.githubusercontent.com/wiki/jim-b/KMS/images/KMS_MenuStructure.png)
+
+The code has the ability to store multiple KMS, Community and Users. Note! This implementation allows each KMS to have multiple Communities and these communities to have (obviously) multiple Users as shown here:
+ 
+![](https://raw.githubusercontent.com/wiki/jim-b/KMS/images/KMS_KMSCommunityUser.png)
+ 
+# 2. Mikey Sakke Overview
+***
+As well as the RFCs detailed above, there are some wiki Pages:
+
+  * [ID based cryptography](http://en.wikipedia.org/wiki/ID-based_cryptography)
+  * [ID based encryption](http://en.wikipedia.org/wiki/ID-based_encryption)
+  * [Sakke](http://en.wikipedia.org/wiki/Sakai%E2%80%93Kasahara_scheme)
+
+Is that all too confusing? Has your brain seeped out through your ears in a desperate attempt to escape from the maths? Fear not, most of it is probably only understandable to a few people, and I'm not one of them either... instead I give you a brief [Bluffers Guide To IBE](https://github.com/jim-b/ECCSI-SAKKE/wiki/A-Bluffers-Guide-To-IBE) explaining why this is actually _interesting_, and with no maths.
+
+***
+# 3. Architecture
+***
 
 ***
 # 4. Building the project
@@ -96,6 +109,6 @@ in __the ECCSI-SAKKE project__ and rebuild it. Then rebuild this (KMS) project a
 
 ![](https://raw.githubusercontent.com/wiki/jim-b/KMS/images/KMS_DirectoryHierachy.png)
 
-![](https://raw.githubusercontent.com/wiki/jim-b/KMS/images/KMS_KMSCommunityUser.png)
+
 
 
