@@ -117,6 +117,29 @@ The following diagram shows the directory/ file layout structure with links out 
 
 # 5.3. Using the KMS data in the ECCSI/ SAKKE project 
 
+***
+# 6. Doxygen
+There is some limited doxygen documentation in the project. To access this you need to install doxygen.
+
+On Linux, you need to install the following repositories (using yum, apt, whatever), or their equivalents. The following assumes CentOS 6:
+
+ * yum install graphviz
+ * yum install boost-graph
+ * yum install texlive
+ * yum install texlive-utils
+ * yum install doxygen
+
+Then (from inside the top level directory, where you cloned this project):
+
+    doxygen Doxyfile
+
+Next, open your web browser (on the same machine) and open file:
+ 
+    file://<path-to-this-dir>/doxygen_output/html/index.html
+
+***
+# 7. APIs
+
 
 
 
