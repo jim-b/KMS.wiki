@@ -10,4 +10,4 @@ This work was part of a personal project to try and understand how the cryptogra
 
 * To make it as clear as possible, by reference out to the RFCs (6507-6509), where specific calculations were described and expected results were indicated, so that these could be checked i.e. A learning exercise/ tool, useful to others trying to understand what is going on internally.
 
-As part of the ECCSI-SAKKE [Mikey-Sakke](https://github.com/jim-b/ECCSI-SAKKE) work I also needed to be able to create my own key material, rather than rely on the RFC values. That work, is this project with a (incredibly simple) text driven menu on top.
+As part of my ECCSI-SAKKE [Mikey-Sakke](https://github.com/jim-b/Mike-Sakke) investigations I also needed to be able to create my own key material, rather than rely on the RFC values alone. That work is this project with a (incredibly simple) text driven menu on top.
