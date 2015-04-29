@@ -4,7 +4,7 @@
   &nbsp;&nbsp;&nbsp;1.1. [Restrictions on use][restrictionsOnUse]<br>
   &nbsp;&nbsp;&nbsp;1.2. [Mikey Sakke Overview][mikeySakke]<br>
 
-&nbsp;2. [Architecture][architecture]<br>
+&nbsp;2. [KMS Menu Structure][kmsMenuStructure]<br>
   &nbsp;&nbsp;&nbsp;3.1. [Design Decisions][designDecisions]<br>
   &nbsp;&nbsp;&nbsp;3.2. [Software Structure][softwareStructure]<br>
 &nbsp;4. [Building][building]<br>
@@ -23,7 +23,7 @@
 [restrictionsOnUse]: https://github.com/jim-b/KMS/wiki#11-restrictions-on-use
 [mikeySakke]: https://github.com/jim-b/KMS/wiki#12-mikey-sakke-overview
 
-[architecture]: https://github.com/jim-b/ECCSI-SAKKE/wiki#3-architecture
+[kmsMenuStructure]: https://github.com/jim-b/KMS/wiki#2-kms-menu-structure
 [designDecisions]: https://github.com/jim-b/ECCSI-SAKKE/wiki#31-design-decisions
 [softwareStructure]: https://github.com/jim-b/ECCSI-SAKKE/wiki#32-software-structure
 
