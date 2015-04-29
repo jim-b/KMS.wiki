@@ -1,6 +1,6 @@
 # Contents
 ***
-&nbsp;1. [Overview][overview]<br>
+&nbsp;1. [Project Overview][overview]<br>
   &nbsp;&nbsp;&nbsp;1.1. [High Level System View][highLevelSystemView]<br>
   &nbsp;&nbsp;&nbsp;1.2. [Restrictions on use][restrictionsOnUse]<br>
   &nbsp;&nbsp;&nbsp;1.3. [Other Implementations][otherImplementations]<br>
@@ -19,6 +19,7 @@
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.3.2. [Community Get Functions][]<br>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.3.3. [User Management Functions][]<br>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.3.3. [User Get Functions][]<br>
+
 [overview]: https://github.com/jim-b/ECCSI-SAKKE/wiki#1-project-overview
 [highLevelSystemView]: https://github.com/jim-b/ECCSI-SAKKE/wiki#11-high-level-system-view
 [restrictionsOnUse]: https://github.com/jim-b/ECCSI-SAKKE/wiki#12-restrictions-on-use
