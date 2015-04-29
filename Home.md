@@ -34,6 +34,7 @@ The code has the ability to store multiple KMS, Community and Users. Note! This 
 
 ***
 # 3. Building the project
+***
 Building on Linux. Development machine was CentOS 6.
 
 This project makes use of the [ECCSI-SAKKE](https://github.com/jim-b/ECCSI-SAKKE) crypto library files that can be cloned by:
@@ -87,9 +88,15 @@ in
 in __the ECCSI-SAKKE project__ and rebuild it. Then rebuild this (KMS) project again.
 
 ***
+# 4. Architecture
+***
+This project uses the ECCSI-SAKKE project, not only for some required cryptographic functions, but also:
+  community and data storage
+  log handling
 
+# 4.1. Software structure
 ![](https://raw.githubusercontent.com/wiki/jim-b/KMS/images/KMS_CodeStructure1.png)
-
+# 4.2. Directory/ File Layout 
 ![](https://raw.githubusercontent.com/wiki/jim-b/KMS/images/KMS_DirectoryHierachy.png)
 
 
