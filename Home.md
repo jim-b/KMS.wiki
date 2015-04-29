@@ -106,8 +106,17 @@ The following diagram shows the directory/ file layout structure with links out 
 ![](https://raw.githubusercontent.com/wiki/jim-b/KMS/images/KMS_DirectoryHierachy.png)
 
 ***
-# 5. How to use the KMS to generate data
+# 5. Using the KMS to generate data
 ***
+
+# 5.1. Creating a KMS
+
+# 5.2. Creating a Community
+
+# 5.3. Creating a User
+
+# 5.3. Using the KMS data in the ECCSI/ SAKKE project 
+
 
 
 
