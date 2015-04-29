@@ -20,7 +20,7 @@
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.3.3. [User Get Functions][]<br>
 
 [overview]: https://github.com/jim-b/KMS/wiki#1-project-overview
-[restrictionsOnUse] https://github.com/jim-b/KMS/wiki#11-restrictions-on-use
+[restrictionsOnUse]: https://github.com/jim-b/KMS/wiki#11-restrictions-on-use
 [mikeySakke]: https://github.com/jim-b/KMS/wiki#12-mikey-sakke-overview
 
 [architecture]: https://github.com/jim-b/ECCSI-SAKKE/wiki#3-architecture
