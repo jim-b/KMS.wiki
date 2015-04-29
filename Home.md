@@ -91,8 +91,9 @@ in __the ECCSI-SAKKE project__ and rebuild it. Then rebuild this (KMS) project a
 # 4. Architecture
 ***
 This project uses the ECCSI-SAKKE project, not only for some required cryptographic functions, but also:
-  community and data storage
-  log handling
+  * community and data storage
+  * Pseudo Random Number Generation
+  * log handling
 
 # 4.1. Software structure
 ![](https://raw.githubusercontent.com/wiki/jim-b/KMS/images/KMS_CodeStructure1.png)
