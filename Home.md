@@ -12,6 +12,30 @@ This work was part of a personal project to try and understand how the cryptogra
 
 As part of my ECCSI-SAKKE [Mikey-Sakke](https://github.com/jim-b/Mikey-Sakke) investigations I also needed to be able to create my own key material, rather than rely on the RFC values alone. That work is this project with a (incredibly simple) text driven menu on top.
 
+##1.1. High Level Menu Structure
+The diagram below shows how the simple KMS menu structure provided with this project allows you to manage KMS, Ciommunities and Users.
+
+![](https://raw.githubusercontent.com/wiki/jim-b/KMS/images/KMS_MenuStructure.png)
+
+The code has the ability to store multiple KMS, Community and Users. Note! This implementation allows each KMS to have multiple Communities and these communities to have (obviously) multiple Users as shown here:
+ 
+ 
+## 1.2. Restrictions on use
+None that I know of; You can use this code for free following the Apache 2.0 License, including the _kudos clause_ provided by the NOTICE text file.
+
+I'm not of entirely up to speed on licensing issues, if something's wrong or I've stepped on anyone else's toes, let me know and I'll put it right.
+
+## 1.3. Other implementations
+There was an existing PoC (Proof of Concept) implementations which was invaluable to me in developing this project, for cross checking expected values. I have **a great deal** of respect for the people who worked on this it was fine work. If you get the chance to check out that version, you can find it here [Secollab's Mikey-Sakke implementation](https://bitbucket.org/secollab/libmikey-sakke/wiki/Home).
+
+I have recently heard of another implementation [Secure Chorus](https://bitbucket.org/securechorus). I do not know for sure if this is the product of the Secure Chorus Group _per se_. Also, I have not checked it out to have a look as I've been to busy doing this.
+
+If you're investigating Mikey Sakke you might want to have a look at either or both of these two as well (or others, if you can find them) and decide, with respect to what you are trying to achieve, what works for you. The other two look to me like they are trying to provide a more complete solution, whereas this project solely concerns itself with the core ECCSI/ SAKKE crypto i.e. no peer interaction with Mikey, or, KMS interaction using the Secure Chorus specifications. Pick what's right for you.
+
+If you know of any other freely implementations please let me know and I'll add them here (see Contact Details below).
+
+
+
 ***
 # 4. Building the project
 Building on Linux. Development machine was CentOS 6.
@@ -74,4 +98,4 @@ in __the ECCSI-SAKKE project__ and rebuild it. Then rebuild this (KMS) project a
 
 ![](https://raw.githubusercontent.com/wiki/jim-b/KMS/images/KMS_KMSCommunityUser.png)
 
-![](https://raw.githubusercontent.com/wiki/jim-b/KMS/images/KMS_MenuStructure.png)
+
