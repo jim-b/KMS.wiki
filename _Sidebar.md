@@ -3,13 +3,16 @@
 &nbsp;1. [Project Overview][overview]<br>
   &nbsp;&nbsp;&nbsp;1.1. [Restrictions on use][restrictionsOnUse]<br>
   &nbsp;&nbsp;&nbsp;1.2. [Mikey Sakke Overview][mikeySakke]<br>
-
 &nbsp;2. [KMS Menu Structure][kmsMenuStructure]<br>
-  &nbsp;&nbsp;&nbsp;3.1. [Design Decisions][designDecisions]<br>
-  &nbsp;&nbsp;&nbsp;3.2. [Software Structure][softwareStructure]<br>
+&nbsp;2. [KMS Menu Structure][kmsMenuStructure]<br>
+
+
 &nbsp;4. [Building][building]<br>
   &nbsp;&nbsp;&nbsp;4.1. [Display Options][displayOptions]<br>
 &nbsp;5. [Doxygen][doxygen]<br>
+
+  &nbsp;&nbsp;&nbsp;3.2. [Software Structure][softwareStructure]<br>
+
 &nbsp;6. [APIs][apis]<br>
   &nbsp;&nbsp;&nbsp;6.1. [ECCSI API][eccsiAPI]<br>
   &nbsp;&nbsp;&nbsp;6.2. [SAKKE API][sakkeAPI]<br>
@@ -22,12 +25,10 @@
 [overview]: https://github.com/jim-b/KMS/wiki#1-project-overview
 [restrictionsOnUse]: https://github.com/jim-b/KMS/wiki#11-restrictions-on-use
 [mikeySakke]: https://github.com/jim-b/KMS/wiki#12-mikey-sakke-overview
-
 [kmsMenuStructure]: https://github.com/jim-b/KMS/wiki#2-kms-menu-structure
-[designDecisions]: https://github.com/jim-b/ECCSI-SAKKE/wiki#31-design-decisions
-[softwareStructure]: https://github.com/jim-b/ECCSI-SAKKE/wiki#32-software-structure
+[building]: https://github.com/jim-b/KMS/wiki#2-kms-menu-structure\\
 
-[building]: https://github.com/jim-b/ECCSI-SAKKE/wiki#4-building-the-project
+[softwareStructure]: https://github.com/jim-b/ECCSI-SAKKE/wiki#32-software-structure
 [displayOptions]:https://github.com/jim-b/ECCSI-SAKKE/wiki#41-display-options
 
 [doxygen]: https://github.com/jim-b/ECCSI-SAKKE/wiki#5-doxygen
