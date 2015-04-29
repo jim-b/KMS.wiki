@@ -91,14 +91,23 @@ in __the ECCSI-SAKKE project__ and rebuild it. Then rebuild this (KMS) project a
 # 4. Architecture
 ***
 This project uses the ECCSI-SAKKE project, not only for some required cryptographic functions, but also:
-  * community and data storage
-  * Pseudo Random Number Generation
-  * log handling
+  * _Community_ and _User_ data storage.
+  * Pseudo Random Number Generation.
+  * Log handling.
 
 # 4.1. Software structure
+The software structure follows a similar (though simpler) model to that implemented for the ECSSI/ SAKKE project and is shown below.
+
 ![](https://raw.githubusercontent.com/wiki/jim-b/KMS/images/KMS_CodeStructure1.png)
+
 # 4.2. Directory/ File Layout 
+The following diagram shows the directory/ file layout structure with links out to the ECCSI-SAKKE libraries.
+
 ![](https://raw.githubusercontent.com/wiki/jim-b/KMS/images/KMS_DirectoryHierachy.png)
+
+***
+# 5. How to use the KMS to generate data
+***
 
 
 
