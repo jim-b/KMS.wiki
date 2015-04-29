@@ -67,3 +67,5 @@ in
 in __the ECCSI-SAKKE project__ and rebuild it. Then rebuild this (KMS) project again.
 
 ***
+
+![](https://raw.githubusercontent.com/wiki/jim-b/KMS/images/)
