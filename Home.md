@@ -357,8 +357,6 @@ Instead, if you want to see the data listed you can do the following from the KM
         4 - List User Details (to send)
     Selection: 0
 
-# 5.4. Wibble
-
 ***
 # 6. Doxygen
 There is some limited doxygen documentation in the project. To access this you need to install doxygen.
