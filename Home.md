@@ -141,6 +141,10 @@ The following diagram shows the directory/ file layout structure with links out 
         4 - List KMS Details
     Selection: 0
 
+Note! The KMS data is stored in file: 
+
+  <your-storage-directory>/kms/kms.mikey-sakke.org
+
 # 5.2. Creating a Community
 
     Community Menu
@@ -173,6 +177,10 @@ The following diagram shows the directory/ file layout structure with links out 
         3 - Delete Community
         4 - List Community Details
     Selection: 0
+
+Note! The Community data is stored in file: 
+
+  <your-storage-directory>/community/community.mikey-sakke.org
 
 # 5.3. Creating a User
     Main Menu
@@ -210,7 +218,146 @@ The following diagram shows the directory/ file layout structure with links out 
         4 - List Community Details
     Selection: 0
 
-# 5.4. Using generated data
+Note! The User data is stored in file:
+
+  <your-storage-directory>/users/2015-04 tel:+441111111111 community.mikey-sakke.org
+
+# 5.4. Display Generated Data
+At this point we have generated KMS, Community and User Key Material and created files for these data. The contents of the _Community_ and _User_ files need to be relayed __securely__ to the Client in order to perform Mikey-Sakke crypto.
+
+You _could_ simply just copy these files to the (_storage/community_ and _storage/user_) storage directories if using the ECCSI-SAKKE project.
+
+Instead, if you want to see the data listed you can do the following from the KMS menu.
+
+    UserMenu
+    --------
+        0 - Return to previous menu
+        1 - List Users
+        2 - Add User
+        3 - Delete User
+        4 - List User Details (to send)
+    Selection: 4
+
+    User to list details for:
+    -------------------------
+            1 - 2015-04 tek:+442222222222 community.mikey-sakke.org
+            2 - 2015-04 tel:+441111111111 community.mikey-sakke.org
+            3 - 2011-02 tel:+447700900123 aliceandbob.co.uk
+        Selection: 2
+
+    ++++++++++++++++++++++++++++++++++++++++++++++++++
+    The following data needs to be relayed (SECURELY!)
+    to the client (perhaps using Secure Chorus message
+    structures), but it's up to you to pick your
+    preferred protocol.
+
+    If you are just using this, and the ECCSI-SAKKE
+    code, you can either modify the USER and COMMUNITY
+    data creation examples provided in the ECCSI-SAKKE
+    project 'es-demo-nnn.c' file, or, just create the
+    file and add the content as indicated below.
+
+    NOTE! If you following the 'modify es-demo-nnn.c'
+    route, for adding this data to the client(s) demo,
+    you will NOT need to include HASH (i.e. only add
+    SSK, RSK and PVT) for the user data. This is
+    because the HASH will calculated and added to the
+    file when it is created.
+
+    >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+    Create User filename:
+        <your-storage-dir>/storage/users/2015-04 tel:+441111111111 community.mikey-sakke.org
+    With the following content:
+
+    SSK:
+        EF78C601 CE73934C BFA1D578 E34E4E3E
+        3FCBAA8F DC8EE0B4 36DD34E9 71DD72D7
+
+    RSK:
+        041BB681 A2008151 EE7A788A ADBFA170
+        8745FE05 94987AA2 D4111410 A98DDA8A
+        78DA6767 4AD22533 ADC20490 1D72DBF2
+        0A01384F FB7799A3 18E4160A 34352A1B
+        66575EB7 53F14C2D 2292608A 38344650
+        AA252745 2CC29A1A C66027D7 19714C38
+        AE5601E3 035B4B93 7C3B8B8E 1C1FDEAB
+        6D466FE1 5E3A65E0 572F0912 D0E9CD44
+        B60D812D 1EAA9B30 370394ED 0791EDEE
+        34B151C8 92802B6E 65750F28 DEFE0028
+        46B2DA19 D052B6CC F4F3C6ED C24722A4
+        FF4F1F36 59ECED52 BE3592E8 18A04A99
+        598CCE1A EA56694B 75B4665D 58D3F91E
+        3A2F613A B6D3D80E 5FB5D090 0988E072
+        04CA5D33 CE29829D 7F1A72A8 BD0D8F2F
+        DF2C26BB 34DD25E3 B3015490 34A23F4F
+        5B
+
+    HASH:
+        CF1B73B8 1A4E4705 974EB91F 70EEE863
+        0025584C B4F10A51 038A8614 1A1608EF
+
+    PVT:
+        041D2EFB DDBB4E00 C31F7CD8 6FFA6CA3
+        BDD1F0C9 93C113FB 2A10622C FA8328BB
+        DAF14480 2672D0CC EF9747E6 0EEAE222
+        F68A92ED 815E523C 5CC045B8 06C1883E
+        D0
+
+    >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+    Create Community filename:
+        <your-storage-dir>/storage/communities/community.mikey-sakke.org
+    With the following content:
+
+    Version:
+        1.0
+
+    CertUri:
+        community.mikey-sakke.org
+
+    KmsUri:
+        kms.mikey-sakke.org
+
+    Revoked:
+        FALSE
+
+    PubEncKey:
+        0478475A 19DB9038 50E4402D 01629185
+        B58971DB CCB08CA2 7AECEE50 DFA2C981
+        DFEF96CA AB8F449C CADC0966 7FC5AC0C
+        28B335CC 7D18A013 5482E97C 8E38FA40
+        0C517734 7CC4E7B1 128A7015 EFF23788
+        77CF4BD2 BBAF911A DD63D9FC 56018134
+        B3D83330 D12C981A A1955951 CCF4F55A
+        231D69C8 3EE82D92 8EC0DFE7 80237C90
+        D93414D5 0EEC3F11 99CD9B06 1C477CDA
+        717AD07F 152EF956 ADD52C2F 2FE3B66D
+        862040D6 9D10E6E6 4F095A57 E5AB1261
+        541DF307 B965243C 0F053420 A92007D5
+        21B83F3C 91F290E8 BDB0BE03 BF6B404A
+        3539D030 A4438B82 244099DF 90F74332
+        B8058462 A37FF4DD 5FC73253 A2892FC6
+        7B08205B D87EE768 6ED7C67F B801F3A8
+        C0
+
+    PubAuthKey:
+        04253587 2D7931C6 891210FF 2CDFFD06
+        FD464107 AC5F819E 5EACC8AC D4BBA806
+        72C813BA 18955F4E A37D9BE3 DD9FAFED
+        38BD1BF9 A9DF42B8 FD3D52E1 C64FB62B
+        E8
+
+    ++++++++++++++++++++++++++++++++++++++++++++++++++
+
+    UserMenu
+    --------
+        0 - Return to previous menu
+        1 - List Users
+        2 - Add User
+        3 - Delete User
+        4 - List User Details (to send)
+    Selection: 0
+
+# 5.4. Wibble
 
 ***
 # 6. Doxygen
