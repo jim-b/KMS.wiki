@@ -9,20 +9,12 @@
 &nbsp;4. [Architecture][architecture]<br>
   &nbsp;&nbsp;&nbsp;4.1. [Software Structure][softwareStructure]<br>
   &nbsp;&nbsp;&nbsp;4.2. [Directory/ File Layout Options][dirFileLayout]<br>
-
-
-&nbsp;5. [Doxygen][doxygen]<br>
-
-  &nbsp;&nbsp;&nbsp;3.2. [Software Structure][softwareStructure]<br>
-
-&nbsp;6. [APIs][apis]<br>
-  &nbsp;&nbsp;&nbsp;6.1. [ECCSI API][eccsiAPI]<br>
-  &nbsp;&nbsp;&nbsp;6.2. [SAKKE API][sakkeAPI]<br>
-  &nbsp;&nbsp;&nbsp;6.3. [Database API][]<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.3.1. [Community Management Functions][communityManagement]<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.3.2. [Community Get Functions][]<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.3.3. [User Management Functions][]<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.3.3. [User Get Functions][]<br>
+&nbsp;5. [Using the KMS][usingKms]<br>
+  &nbsp;&nbsp;&nbsp;5.1. [Creating a KMS][creatingKMS]<br>
+  &nbsp;&nbsp;&nbsp;5.2. [Creating a community][creatingCommunity]<br>
+  &nbsp;&nbsp;&nbsp;5.3. [Creating a User][creatingUser]<br>
+&nbsp;6. [Doxygen][doxygen]<br>
+&nbsp;7. [APIs][apis]<br>
 
 [overview]: https://github.com/jim-b/KMS/wiki#1-project-overview
 [restrictionsOnUse]: https://github.com/jim-b/KMS/wiki#11-restrictions-on-use
@@ -33,9 +25,10 @@
 [architecture]: https://github.com/jim-b/KMS/wiki#4-architecture
 [softwareStructure]: https://github.com/jim-b/KMS/wiki#41-software-structure
 [dirFileLayout]: https://github.com/jim-b/KMS/wiki#42-directory-file-layout
-https://github.com/jim-b/KMS/wiki#5-using-the-kms-to-generate-data
-https://github.com/jim-b/KMS/wiki#51-creating-a-kms
-https://github.com/jim-b/KMS/wiki#52-creating-a-community
-https://github.com/jim-b/KMS/wiki#53-creating-a-user
+[usingKms]: https://github.com/jim-b/KMS/wiki#5-using-the-kms
+[creatingKMS]: https://github.com/jim-b/KMS/wiki#51-creating-a-kms
+[creatingCommunity]: https://github.com/jim-b/KMS/wiki#52-creating-a-community
+[creatingUser]: https://github.com/jim-b/KMS/wiki#53-creating-a-user
 [doxygen]: https://github.com/jim-b/KMS/wiki#6-doxygen
+[apis]: https://github.com/jim-b/KMS/wiki#7-apis
 
