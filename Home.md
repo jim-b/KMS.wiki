@@ -225,7 +225,7 @@ Note! The User data is stored in file:
 # 5.4. Display Generated Data
 At this point we have generated _KMS_, _Community_ and _User_ Key Material and created files for these data. The contents of the _Community_ and _User_ files need to be relayed __securely__ to the Client in order to perform Mikey-Sakke crypto.
 
-You _could_ simply just copy these files to the (_storage/community_ and _storage/user_) storage directories if using the ECCSI-SAKKE project.
+You _could_ simply just copy these files to the (_storage/community_ and _storage/user_) storage directories, if using the ECCSI-SAKKE project.
 
 Instead, if you want to see the data listed you can do the following from the KMS menu.
 
@@ -356,6 +356,9 @@ Instead, if you want to see the data listed you can do the following from the KM
         3 - Delete User
         4 - List User Details (to send)
     Selection: 0
+
+# 5.5. Using Generated Data
+An example of how to use the generated _Community_ and _User_ data can be found in [es-demo-2.c](https://github.com/jim-b/ECCSI-SAKKE/blob/master/es-demo-2.c) of the [ECCSI-SAKKE](https://github.com/jim-b/ECCSI-SAKKE) project. 
 
 ***
 # 6. Doxygen
