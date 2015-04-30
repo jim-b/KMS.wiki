@@ -6,10 +6,10 @@
 &nbsp;2. [KMS Menu Structure][kmsMenuStructure]<br>
 &nbsp;3. [Building the project][building]<br>
 &nbsp;3.1. [Display options][displayOptions]<br>
-
-
 &nbsp;4. [Building][building]<br>
   &nbsp;&nbsp;&nbsp;4.1. [Display Options][displayOptions]<br>
+
+  &nbsp;&nbsp;&nbsp;1.2. [Software Structure][softwareStructure]<br>
 &nbsp;5. [Doxygen][doxygen]<br>
 
   &nbsp;&nbsp;&nbsp;3.2. [Software Structure][softwareStructure]<br>
@@ -29,8 +29,9 @@
 [kmsMenuStructure]: https://github.com/jim-b/KMS/wiki#2-kms-menu-structure
 [building]: https://github.com/jim-b/KMS/wiki#3-building-the-project
 [displayOptions]: https://github.com/jim-b/KMS/wiki#31-display-options
+[softwareStructure]: https://github.com/jim-b/KMS/wiki#41-software-structure
 
-[softwareStructure]: https://github.com/jim-b/ECCSI-SAKKE/wiki#32-software-structure
+
 
 
 [doxygen]: https://github.com/jim-b/ECCSI-SAKKE/wiki#5-doxygen
