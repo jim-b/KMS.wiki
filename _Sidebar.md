@@ -29,6 +29,7 @@
 [creatingKMS]: https://github.com/jim-b/KMS/wiki#51-creating-a-kms
 [creatingCommunity]: https://github.com/jim-b/KMS/wiki#52-creating-a-community
 [creatingUser]: https://github.com/jim-b/KMS/wiki#53-creating-a-user
+[usingGeneratedData]: https://github.com/jim-b/KMS/wiki#53-using-generated-data
 [doxygen]: https://github.com/jim-b/KMS/wiki#6-doxygen
 [apis]: https://github.com/jim-b/KMS/wiki#7-apis
 
