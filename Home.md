@@ -141,9 +141,9 @@ The following diagram shows the directory/ file layout structure with links out 
     Selection: 0
 
 Note! The KMS data is stored in file: 
-<par>
+<br>
     <your-storage-directory>/kms/kms.mikey-sakke.org
-</par>
+</br>
 # 5.2. Creating a Community
 
     Community Menu
