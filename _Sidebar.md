@@ -18,7 +18,7 @@
 &nbsp;6. [Doxygen][doxygen]<br>
 &nbsp;7. [APIs][apis]<br>
 &nbsp;8. [To do][toDo]<br>
-&nbsp;9. [Contact Details][contactDetails]<br>
+&nbsp;9. [Contact details][contactDetails]<br>
 
 [overview]: https://github.com/jim-b/KMS/wiki#1-project-overview
 [restrictionsOnUse]: https://github.com/jim-b/KMS/wiki#11-restrictions-on-use
@@ -38,4 +38,4 @@
 [doxygen]: https://github.com/jim-b/KMS/wiki#6-doxygen
 [apis]: https://github.com/jim-b/KMS/wiki#7-apis
 [toDo]: https://github.com/jim-b/KMS/wiki#8-to-do
-
+[contactDetails]: https://github.com/jim-b/KMS/wiki#9-contact-details
