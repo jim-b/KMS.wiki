@@ -5,6 +5,7 @@
   &nbsp;&nbsp;&nbsp;1.2. [Mikey Sakke Overview][mikeySakke]<br>
 &nbsp;2. [KMS Menu Structure][kmsMenuStructure]<br>
 &nbsp;3. [Building the project][building]<br>
+&nbsp;3.1. [Display options][displayOptions]<br>
 
 
 &nbsp;4. [Building][building]<br>
@@ -27,9 +28,10 @@
 [mikeySakke]: https://github.com/jim-b/KMS/wiki#12-mikey-sakke-overview
 [kmsMenuStructure]: https://github.com/jim-b/KMS/wiki#2-kms-menu-structure
 [building]: https://github.com/jim-b/KMS/wiki#3-building-the-project
+[displayOptions]: https://github.com/jim-b/KMS/wiki#31-display-options
 
 [softwareStructure]: https://github.com/jim-b/ECCSI-SAKKE/wiki#32-software-structure
-[displayOptions]:https://github.com/jim-b/ECCSI-SAKKE/wiki#41-display-options
+
 
 [doxygen]: https://github.com/jim-b/ECCSI-SAKKE/wiki#5-doxygen
 
