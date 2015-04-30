@@ -223,7 +223,7 @@ Note! The User data is stored in file:
   <your-storage-directory>/users/2015-04 tel:+441111111111 community.mikey-sakke.org
 
 # 5.4. Display Generated Data
-At this point we have generated KMS, Community and User Key Material and created files for these data. The contents of the _Community_ and _User_ files need to be relayed __securely__ to the Client in order to perform Mikey-Sakke crypto.
+At this point we have generated _KMS_, _Community_ and _User_ Key Material and created files for these data. The contents of the _Community_ and _User_ files need to be relayed __securely__ to the Client in order to perform Mikey-Sakke crypto.
 
 You _could_ simply just copy these files to the (_storage/community_ and _storage/user_) storage directories if using the ECCSI-SAKKE project.
 
