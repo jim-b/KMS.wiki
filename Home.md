@@ -114,7 +114,7 @@ The following diagram shows the directory/ file layout structure with links out 
 
 # 5.3. Creating a User
 
-# 5.3. Using generated data
+# 5.4. Using generated data
 
 ***
 # 6. Doxygen
