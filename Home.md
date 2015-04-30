@@ -20,7 +20,6 @@ I'm not of entirely up to speed on licensing issues, if something's wrong or I'v
 ## 1.2. Mikey-Sakke Overview
 As this project __requires__ the ECCSI-SAKKE project to work and this has a wiki covering Mikey-Sakke and how that project is constructed and works, I would suggest a quick read of that [here](https://github.com/jim-b/ECCSI-SAKKE/wiki).
 
-
 ***
 # 2. KMS Menu Structure
 
@@ -142,9 +141,9 @@ The following diagram shows the directory/ file layout structure with links out 
     Selection: 0
 
 Note! The KMS data is stored in file: 
-
-  <your-storage-directory>/kms/kms.mikey-sakke.org
-
+<p>
+    <your-storage-directory>/kms/kms.mikey-sakke.org
+</p>
 # 5.2. Creating a Community
 
     Community Menu
