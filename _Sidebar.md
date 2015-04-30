@@ -6,7 +6,7 @@
 &nbsp;2. [KMS Menu Structure][kmsMenuStructure]<br>
 &nbsp;3. [Building the project][building]<br>
   &nbsp;&nbsp;&nbsp;3.1. [Display options][displayOptions]<br>
-&nbsp;4. [Building][building]<br>
+&nbsp;4. [Architecture][architecture]<br>
   &nbsp;&nbsp;&nbsp;4.1. [Software Structure][softwareStructure]<br>
   &nbsp;&nbsp;&nbsp;4.2. [Directory/ File Layout Options][dirFileLayout]<br>
 
@@ -30,6 +30,7 @@
 [kmsMenuStructure]: https://github.com/jim-b/KMS/wiki#2-kms-menu-structure
 [building]: https://github.com/jim-b/KMS/wiki#3-building-the-project
 [displayOptions]: https://github.com/jim-b/KMS/wiki#31-display-options
+[architecture]: https://github.com/jim-b/KMS/wiki#4-architecture
 [softwareStructure]: https://github.com/jim-b/KMS/wiki#41-software-structure
 [dirFileLayout]: https://github.com/jim-b/KMS/wiki#42-directory-file-layout
 
