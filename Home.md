@@ -23,7 +23,7 @@ As this project __requires__ the ECCSI-SAKKE project to work and this has a wiki
 
 ***
 # 2. KMS Menu Structure
-***
+
 The KMS provides a simple text based menu system as shown below:
 
 ![](https://raw.githubusercontent.com/wiki/jim-b/KMS/images/KMS_MenuStructure.png)
@@ -34,7 +34,7 @@ The code has the ability to store multiple KMS, Community and Users. Note! This 
 
 ***
 # 3. Building the project
-***
+
 Building on Linux. Development machine was CentOS 6.
 
 This project makes use of the [ECCSI-SAKKE](https://github.com/jim-b/ECCSI-SAKKE) crypto library files that can be cloned by:
@@ -89,7 +89,7 @@ in __the ECCSI-SAKKE project__ and rebuild it. Then rebuild this (KMS) project a
 
 ***
 # 4. Architecture
-***
+
 This project uses the ECCSI-SAKKE project, not only for some required cryptographic functions, but also:
   * _Community_ and _User_ data storage.
   * Pseudo Random Number Generation.
@@ -106,8 +106,7 @@ The following diagram shows the directory/ file layout structure with links out 
 ![](https://raw.githubusercontent.com/wiki/jim-b/KMS/images/KMS_DirectoryHierachy.png)
 
 ***
-# 5. Using the KMS to generate data
-***
+# 5. Using the KMS
 
 # 5.1. Creating a KMS
 
