@@ -8,12 +8,12 @@
   &nbsp;&nbsp;&nbsp;3.1. [Display options][displayOptions]<br>
 &nbsp;4. [Architecture][architecture]<br>
   &nbsp;&nbsp;&nbsp;4.1. [Software Structure][softwareStructure]<br>
-  &nbsp;&nbsp;&nbsp;4.2. [Directory/ File Layout Options][dirFileLayout]<br>
+  &nbsp;&nbsp;&nbsp;4.2. [Directory/ File Layout][dirFileLayout]<br>
 &nbsp;5. [Using the KMS][usingKms]<br>
   &nbsp;&nbsp;&nbsp;5.1. [Creating a KMS][creatingKMS]<br>
   &nbsp;&nbsp;&nbsp;5.2. [Creating a community][creatingCommunity]<br>
   &nbsp;&nbsp;&nbsp;5.3. [Creating a User][creatingUser]<br>
-  &nbsp;&nbsp;&nbsp;5.3. [Using Generated Data][usingGeneratedData]<br>
+  &nbsp;&nbsp;&nbsp;5.3. [Using generated data][usingGeneratedData]<br>
 &nbsp;6. [Doxygen][doxygen]<br>
 &nbsp;7. [APIs][apis]<br>
 
