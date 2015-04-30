@@ -35,7 +35,7 @@
 [dirFileLayout]: https://github.com/jim-b/KMS/wiki#42-directory-file-layout
 https://github.com/jim-b/KMS/wiki#5-using-the-kms-to-generate-data
 https://github.com/jim-b/KMS/wiki#51-creating-a-kms
-
+https://github.com/jim-b/KMS/wiki#53-creating-a-user
 
 [doxygen]: https://github.com/jim-b/ECCSI-SAKKE/wiki#5-doxygen
 
