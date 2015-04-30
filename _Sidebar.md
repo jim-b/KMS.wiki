@@ -25,7 +25,7 @@
 [architecture]: https://github.com/jim-b/KMS/wiki#4-architecture
 [softwareStructure]: https://github.com/jim-b/KMS/wiki#41-software-structure
 [dirFileLayout]: https://github.com/jim-b/KMS/wiki#42-directory-file-layout
-[usingKms]: https://github.com/jim-b/KMS/wiki#5-using-the-kms
+[usingKms]: https://github.com/jim-b/KMS/wiki#5-using-the-kms-to-generate-data
 [creatingKMS]: https://github.com/jim-b/KMS/wiki#51-creating-a-kms
 [creatingCommunity]: https://github.com/jim-b/KMS/wiki#52-creating-a-community
 [creatingUser]: https://github.com/jim-b/KMS/wiki#53-creating-a-user
