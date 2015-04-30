@@ -109,6 +109,36 @@ The following diagram shows the directory/ file layout structure with links out 
 # 5. Using the KMS
 
 # 5.1. Creating a KMS
+    Main Menu
+    =========
+        0 Exit
+        1 KMS Management
+        2 Community Management
+        3 User Management
+    Selection: 1
+
+    KMS Menu
+    --------
+        0 - Return to previous menu
+        1 - List KMS
+        2 - Add KMS
+        3 - Delete KMS
+        4 - List KMS Details
+    Selection: 2
+        Enter name of new KMS: mikey-sakke.org
+        Enter a version for these KMS data (optional): 1.0
+        Enter an owner for these KMS data (optional): Jim Buller
+        Do you want to use RFC values, rather than random? (y/n): n
+    KMS save successful
+
+    KMS Menu
+    --------
+        0 - Return to previous menu
+        1 - List KMS
+        2 - Add KMS
+        3 - Delete KMS
+        4 - List KMS Details
+    Selection: 0
 
 # 5.2. Creating a Community
 
