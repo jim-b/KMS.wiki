@@ -4,7 +4,7 @@
   &nbsp;&nbsp;&nbsp;1.1. [Restrictions on use][restrictionsOnUse]<br>
   &nbsp;&nbsp;&nbsp;1.2. [Mikey Sakke Overview][mikeySakke]<br>
 &nbsp;2. [KMS Menu Structure][kmsMenuStructure]<br>
-&nbsp;2. [Building the project][building]<br>
+&nbsp;3. [Building the project][building]<br>
 
 
 &nbsp;4. [Building][building]<br>
