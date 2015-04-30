@@ -5,11 +5,13 @@
   &nbsp;&nbsp;&nbsp;1.2. [Mikey Sakke Overview][mikeySakke]<br>
 &nbsp;2. [KMS Menu Structure][kmsMenuStructure]<br>
 &nbsp;3. [Building the project][building]<br>
-&nbsp;3.1. [Display options][displayOptions]<br>
+  &nbsp;&nbsp;&nbsp;3.1. [Display options][displayOptions]<br>
+  &nbsp;&nbsp;&nbsp;3.2. [Software Structure][softwareStructure]<br>
 &nbsp;4. [Building][building]<br>
   &nbsp;&nbsp;&nbsp;4.1. [Display Options][displayOptions]<br>
+  &nbsp;&nbsp;&nbsp;4.2. [Directory/ File Layout Options][dirFileLayout]<br>
 
-  &nbsp;&nbsp;&nbsp;1.2. [Software Structure][softwareStructure]<br>
+
 &nbsp;5. [Doxygen][doxygen]<br>
 
   &nbsp;&nbsp;&nbsp;3.2. [Software Structure][softwareStructure]<br>
@@ -30,6 +32,7 @@
 [building]: https://github.com/jim-b/KMS/wiki#3-building-the-project
 [displayOptions]: https://github.com/jim-b/KMS/wiki#31-display-options
 [softwareStructure]: https://github.com/jim-b/KMS/wiki#41-software-structure
+[dirFileLayout]: https://github.com/jim-b/KMS/wiki#42-directory-file-layout
 
 
 
