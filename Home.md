@@ -108,13 +108,11 @@ The following diagram shows the directory/ file layout structure with links out 
 
 ***
 # 5. Using the KMS
-This KMS project implements a simple text driven menu to show how the calls needed to create KMS, Community and User data.
+This KMS project implements a simple text driven menu to show how the calls needed to create KMS, Community and User data. You can use the [kmsMenu.c](https://github.com/jim-b/KMS/blob/master/kmsMenu.c) code to see how calls are made to the underlying KMS code to generate and manage Key Material (list-items, add, delete, list-details-for). Specifically, for:
 
-You can use the [kmsMenu.c](https://github.com/jim-b/KMS/blob/master/kmsMenu.c) code to see how calls are made to the KMS code to generate Key Material, specifically for:
-
-  * [kmsMenu](https://github.com/jim-b/KMS/blob/master/kmsMenu.c#L196)
-  * [communityMenu](https://github.com/jim-b/KMS/blob/master/kmsMenu.c#L505)
-  * [userMenu](https://github.com/jim-b/KMS/blob/master/kmsMenu.c#L831)
+  * [kms](https://github.com/jim-b/KMS/blob/master/kmsMenu.c#L196)
+  * [community](https://github.com/jim-b/KMS/blob/master/kmsMenu.c#L505)
+  * [user](https://github.com/jim-b/KMS/blob/master/kmsMenu.c#L831)
 
 # 5.1. Creating a KMS
 Note! z_T and KSAK data in the generated KMS file __MUST__ remain secure on the KMS otherwise security is compromised!
