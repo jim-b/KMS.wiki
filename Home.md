@@ -390,8 +390,6 @@ Pretty much there I think.
 * Peer review and testing please, anyone?
 * There's some magic numbers to quash.
 * There's still a few return values to check.
-* Add ec-demo-2 a demonstration not using RFC values and with Alice and Bob using different ID's. I know this works, as I've tested it. I just haven't checked in the code yet.
-* Presently writing the Key Mat generator (as _might_ exist in a __KMS__), so that users can generate their own Key Mat for new _Communities_ and _Users_ and use it in this code.    
 
 ***
 #9. Contact details
