@@ -115,7 +115,7 @@ The following diagram shows the directory/ file layout structure with links out 
 
 # 5.3. Creating a User
 
-# 5.3. Using the KMS data in the ECCSI/ SAKKE project 
+# 5.3. Using the KMS 
 
 ***
 # 6. Doxygen
