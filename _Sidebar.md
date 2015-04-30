@@ -17,6 +17,8 @@
   &nbsp;&nbsp;&nbsp;5.4. [Using Generated Data][usingGeneratedData]<br>
 &nbsp;6. [Doxygen][doxygen]<br>
 &nbsp;7. [APIs][apis]<br>
+&nbsp;8. [To do][toDo]<br>
+&nbsp;9. [Contact Details][contactDetails]<br>
 
 [overview]: https://github.com/jim-b/KMS/wiki#1-project-overview
 [restrictionsOnUse]: https://github.com/jim-b/KMS/wiki#11-restrictions-on-use
@@ -35,4 +37,5 @@
 [usingGeneratedData]: https://github.com/jim-b/KMS/wiki#55-using-generated-data
 [doxygen]: https://github.com/jim-b/KMS/wiki#6-doxygen
 [apis]: https://github.com/jim-b/KMS/wiki#7-apis
+[toDo]: https://github.com/jim-b/KMS/wiki#8-to-do
 
