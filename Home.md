@@ -199,6 +199,7 @@ The following diagram shows the directory/ file layout structure with links out 
             2 - aliceandbob.co.uk
         Selection: 1
         Do you want to use RFC values, rather than random? (y/n): n
+    User save successful
 
     Community Menu
     --------------
