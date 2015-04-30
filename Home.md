@@ -384,17 +384,14 @@ Next, open your web browser (on the same machine) and open file:
     file://<path-to-this-dir>/doxygen_output/html/index.html
 
 ***
-# 7. APIs
-
-***
-# 8. To do
+# 7. To do
 Pretty much there I think.
 * Peer review and testing please, anyone?
 * There's some magic numbers to quash.
 * There's still a few return values to check.
 
 ***
-#9. Contact details
+#8. Contact details
     jim<-AT->mikey-sakke.org
 
 
