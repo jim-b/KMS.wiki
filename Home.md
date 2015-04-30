@@ -109,6 +109,7 @@ The following diagram shows the directory/ file layout structure with links out 
 # 5. Using the KMS
 
 # 5.1. Creating a KMS
+
     Main Menu
     =========
         0 Exit
@@ -125,7 +126,7 @@ The following diagram shows the directory/ file layout structure with links out 
         3 - Delete KMS
         4 - List KMS Details
     Selection: 2
-        Enter name of new KMS: mikey-sakke.org
+        Enter name of new KMS: kms.mikey-sakke.org
         Enter a version for these KMS data (optional): 1.0
         Enter an owner for these KMS data (optional): Jim Buller
         Do you want to use RFC values, rather than random? (y/n): n
@@ -142,7 +143,71 @@ The following diagram shows the directory/ file layout structure with links out 
 
 # 5.2. Creating a Community
 
+    Community Menu
+    --------------
+        0 - Return to previous menu
+        1 - List Communities
+        2 - Add Community
+        3 - Delete Community
+        4 - List Community Details
+    Selection: 2
+        Name of new community     : community.mikey-sakke.org
+        Version (optional)        : 1.0
+        Select KmsUri             :
+            1 - kms.mikey-sakke.org
+            2 - aliceandbob.co.uk
+        Selection: 1
+        Issuer (optional)         :
+        Valid From (optional)     :
+        Valid To (optional)       :
+        Revoked (y|n default 'N') :
+        User ID Format (optional) :
+        KMS domain list (optional):
+    Community save successful
+
+    Community Menu
+    --------------
+        0 - Return to previous menu
+        1 - List Communities
+        2 - Add Community
+        3 - Delete Community
+        4 - List Community Details
+    Selection: 0
+
 # 5.3. Creating a User
+    Main Menu
+    =========
+        0 Exit
+        1 KMS Management
+        2 Community Management
+        3 User Management
+    Selection: 3
+
+    UserMenu
+    --------
+        0 - Return to previous menu
+        1 - List Users
+        2 - Add User
+        3 - Delete User
+        4 - List User Details (to send)
+    Selection: 2
+        Note! entries are not validated.
+        Enter date validity for new User (YYYY-MM): 2015-04
+        Enter identify of new User (e.g. tel:+number): tel:+441111111111
+        Which community is the new user part of:
+            1 - community.mikey-sakke.org
+            2 - aliceandbob.co.uk
+        Selection: 1
+        Do you want to use RFC values, rather than random? (y/n): n
+
+    Community Menu
+    --------------
+        0 - Return to previous menu
+        1 - List Communities
+        2 - Add Community
+        3 - Delete Community
+        4 - List Community Details
+    Selection: 0
 
 # 5.4. Using generated data
 
