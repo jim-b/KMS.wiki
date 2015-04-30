@@ -106,8 +106,10 @@ The following diagram shows the directory/ file layout structure with links out 
 
 ***
 # 5. Using the KMS
+This KMS project implements a simple text driven menu to show how the calls needed to create KMS, Community and User data. 
 
 # 5.1. Creating a KMS
+Note! z_T and KSAK data in the generated KMS file __MUST__ remain secure on the KMS otherwise security is compromised!
 
     Main Menu
     =========
