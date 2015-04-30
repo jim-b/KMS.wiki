@@ -14,6 +14,7 @@
   &nbsp;&nbsp;&nbsp;5.2. [Creating a community][creatingCommunity]<br>
   &nbsp;&nbsp;&nbsp;5.3. [Creating a User][creatingUser]<br>
   &nbsp;&nbsp;&nbsp;5.3. [Display Generated Data][displayGeneratedData]<br>
+  &nbsp;&nbsp;&nbsp;5.4. [Using Generated Data][usingGeneratedData]<br>
 &nbsp;6. [Doxygen][doxygen]<br>
 &nbsp;7. [APIs][apis]<br>
 
@@ -31,6 +32,7 @@
 [creatingCommunity]: https://github.com/jim-b/KMS/wiki#52-creating-a-community
 [creatingUser]: https://github.com/jim-b/KMS/wiki#53-creating-a-user
 [displayGeneratedData]: https://github.com/jim-b/KMS/wiki#54-display-generated-data
+[usingGeneratedData]: https://github.com/jim-b/KMS/wiki#55-using-generated-data
 [doxygen]: https://github.com/jim-b/KMS/wiki#6-doxygen
 [apis]: https://github.com/jim-b/KMS/wiki#7-apis
 
