@@ -6,9 +6,8 @@
 &nbsp;2. [KMS Menu Structure][kmsMenuStructure]<br>
 &nbsp;3. [Building the project][building]<br>
   &nbsp;&nbsp;&nbsp;3.1. [Display options][displayOptions]<br>
-  &nbsp;&nbsp;&nbsp;3.2. [Software Structure][softwareStructure]<br>
 &nbsp;4. [Building][building]<br>
-  &nbsp;&nbsp;&nbsp;4.1. [Display Options][displayOptions]<br>
+  &nbsp;&nbsp;&nbsp;4.1. [Software Structure][softwareStructure]<br>
   &nbsp;&nbsp;&nbsp;4.2. [Directory/ File Layout Options][dirFileLayout]<br>
 
 
