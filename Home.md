@@ -398,7 +398,7 @@ Pretty much there I think.
 
 ***
 #8. Contact details
-    Through github
+Through github
 
 
 
