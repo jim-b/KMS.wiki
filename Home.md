@@ -3,7 +3,7 @@ Mikey-Sakke KMS
 ---
 ***
 
-#1. Project overview
+# 1. Project overview
 This work was part of a personal project to try and understand how the cryptography, often referred to as Mikey Sakke,  described in RFCs [6507](https://tools.ietf.org/html/rfc6507), [6508](https://tools.ietf.org/html/rfc6508) and (parts of) [6509](https://tools.ietf.org/html/rfc6509) worked. I had a few personal goals for this development:
 
 * Produce a simple (as possible), easy to build, 'C' implementation using OpenSSL for the maths.
@@ -397,7 +397,7 @@ Pretty much there I think.
 * There's still a few return values to check.
 
 ***
-#8. Contact details
+# 8. Contact details
 Through github
 
 
